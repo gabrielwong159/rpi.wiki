@@ -1,4 +1,4 @@
-Setting up SSH allows you to gain remote access to your Raspberry Pi. This is helpful for controlling your Raspberry Pi wirelessly, and without HDMI or other peripherals.
+Setting up SSH allows you to gain remote access to your Raspberry Pi. This is helpful for controlling your Raspberry Pi wirelessly, and without HDMI or other peripherals. Note that both devices need to be on the same network in order for any of these to work.
 
 > To determine your Raspberry Pi's IP address, enter `ifconfig` or `ifconfig wlan0` in the Terminal.
 > `wlan0` is your WiFi interface, while `eth0` is your LAN interface.
