@@ -1,4 +1,3 @@
-# Installation
 There are two main ways to install Raspbian onto your Raspberry Pi.  
 
 ## NOOBS
@@ -29,7 +28,7 @@ Insert the SD card into the Raspberry Pi and boot it up. The default credentials
 username: pi
 password: raspberry
 ```
-> Please change the default password! Instructions can be found [here]().  
+> Please change the default password! Instructions can be found [here](https://github.com/gabrielwong159/rpi/wiki/Changing-your-password).  
 
 Then, follow the instructions in `Part 1 - Build the Foundation` [here](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=133691) to complete your initial setup.  
 
