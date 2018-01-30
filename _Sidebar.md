@@ -8,6 +8,7 @@
     * [Updating pip](https://github.com/gabrielwong159/rpi/wiki/Updating-pip)
     * [OpenCV](https://github.com/gabrielwong159/rpi/wiki/Installing-OpenCV)
     * [Selenium w/ Firefox](https://github.com/gabrielwong159/rpi/wiki/Installing-Selenium-with-Firefox-on-Python)
+    * [Camera streaming](https://github.com/gabrielwong159/rpi/wiki/Camera-streaming)
 1. Additional information
     * [Fresh installation summary](https://github.com/gabrielwong159/rpi/wiki/Fresh-installation-summary)
     * [Configure programs to run on start-up](https://github.com/gabrielwong159/rpi/wiki/Allowing-a-program-to-run-on-start-up)
