@@ -7,3 +7,5 @@ sudo python get-pip.py
 # python 3
 sudo python3 get-pip.py
 ```
+
+[Source](https://pip.pypa.io/en/stable/installing/)
