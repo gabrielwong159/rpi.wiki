@@ -5,5 +5,5 @@
     * [Setting up remote access](https://github.com/gabrielwong159/rpi/wiki/Setting-up-remote-access)
     * [Enabling HDMI by default](https://github.com/gabrielwong159/rpi/wiki/Enabling-HDMI-by-default)
 3. Additional Information
-    * [Fresh Installation Summary](https://github.com/gabrielwong159/rpi/wiki/Fresh-Installation---Summary)
+    * [Fresh installation summary](https://github.com/gabrielwong159/rpi/wiki/Fresh-Installation---Summary)
     * [Backing up your Pi](https://github.com/gabrielwong159/rpi/wiki/Backing-up-and-shrinking-an-SD-card-image)
