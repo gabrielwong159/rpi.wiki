@@ -10,4 +10,5 @@
     * [Selenium w/ Firefox](https://github.com/gabrielwong159/rpi/wiki/Installing-Selenium-with-Firefox-on-Python)
 1. Additional information
     * [Fresh installation summary](https://github.com/gabrielwong159/rpi/wiki/Fresh-installation-summary)
+    * [Configure programs to run on start-up](https://github.com/gabrielwong159/rpi/wiki/Allowing-a-program-to-run-on-start-up)
     * [Backing up your Pi](https://github.com/gabrielwong159/rpi/wiki/Backing-up-and-shrinking-an-SD-card-image)
