@@ -11,7 +11,7 @@ Then, extract all the files inside the downloaded ZIP onto the SD card. The file
 
 #### Installation
 Afterwards, insert the SD card into the Raspberry Pi and boot it up to begin installation. 
-NOTE: Plug in the HDMI cable before switching on the Raspberry Pi. For more information, see the page on [HDMI on Raspberry Pi]().
+NOTE: Plug in the HDMI cable before switching on the Raspberry Pi. For more information, see the page on [HDMI on Raspberry Pi](https://github.com/gabrielwong159/rpi/wiki/Enabling-default-HDMI-on-Raspberry-Pi).
 
 [Official Raspberry Pi documentation on NOOBS installation](https://www.raspberrypi.org/documentation/installation/noobs.md)
 
@@ -32,7 +32,7 @@ password: raspberry
 
 Then, follow the instructions in `Part 1 - Build the Foundation` [here](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=133691) to complete your initial setup.  
 
-At this point, your Raspberry Pi is ready for use. You might find it helpful to [setup SSH] for headless use. To install a GUI for your Raspberry Pi, continue with the rest of this page.
+At this point, your Raspberry Pi is ready for use. You might find it helpful to [setup SSH](https://github.com/gabrielwong159/rpi/wiki/Setting-up-remote-access#ssh) for headless use. To install a GUI for your Raspberry Pi, continue with the rest of this page.
 
 #### GUI Installation (optional)
 Follow the [same link as above](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=133691), but start at `Part 2 - Bring in the Furniture`.
