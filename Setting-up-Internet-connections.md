@@ -48,6 +48,13 @@ network={
 }
 ```
 
+## Setting up Ethernet
+For this, you need a LAN cable, and connect your main device to the Raspberry Pi via the LAN port.  
+
+Then, follow the instructions [here](https://anwaarullah.wordpress.com/2013/08/12/sharing-wifi-internet-connection-with-raspberry-pi-through-lanethernet-headless-mode/).
+
+Personally, I have tried and tested `Striner's method`.
+
 ## Additional information
 ### Static IP address
 If you require a static IP address, avoid using DHCP. In the `/etc/network/interfaces` file, use the following configuration instead:
