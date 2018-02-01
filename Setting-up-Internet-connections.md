@@ -80,8 +80,9 @@ network={
 	eap=PEAP
 	identity="username@email.com"
 	password="your-password-here"
+        phase1="peaplabel=0"
 	phase2="auth=MSCHAPV2"
 }
 ```
 
-[Alternative source](https://www.raspberrypi.org/forums/viewtopic.php?t=111100)
+[Source](https://www.raspberrypi.org/forums/viewtopic.php?t=111100)
