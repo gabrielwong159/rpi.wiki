@@ -52,10 +52,3 @@ scons
 swig
 arduino
 ```
-
-##### `~/.vimrc`
-> For personal bookkeeping
-```
-set ts=8 sw=4 softtabstop=0 expandtab smarttab backspace=2 number ruler
-syntax on
-```
