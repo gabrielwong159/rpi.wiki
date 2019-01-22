@@ -60,12 +60,13 @@ Personally, I have tried and tested `Striner's method`.
 If you require a static IP address, avoid using DHCP. In the `/etc/network/interfaces` file, use the following configuration instead:
 ```
 auto wlan0
+allow-hotplug wlan0
 iface wlan0 inet static
-address <ip-address>
-netmask <netmask>
-address <gateway-address>
+    address <ip-address>
+    netmask <netmask>
+    gateway <gateway-address>
+    dns-nameservers 8.8.8.8
 wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
-iface default inet dhcp
 ```
 
 ### Using school WiFi/eduroam
